@@ -1,5 +1,7 @@
 # binpeek
 
+[![CI](https://github.com/antonocik/binpeek/actions/workflows/ci.yml/badge.svg)](https://github.com/antonocik/binpeek/actions/workflows/ci.yml)
+
 A small Rust CLI that reads the structure of a binary: what format it is, where it
 starts, what sections it carries, which strings are inside, and how random each part
 looks.
