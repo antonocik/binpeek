@@ -1,0 +1,8 @@
+[package]
+name = "binpeek"
+version = "0.1.0"
+edition = "2021"
+description = "Read the structure of a binary: format, entry point, sections, strings and entropy."
+license = "MIT"
+
+[dependencies]
